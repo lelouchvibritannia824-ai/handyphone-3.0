@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "taschenhandy",
+  "version": "0.3.0",
+  "name": "Taschenhandy",
+  "description": "Clientseitiges Handy: private Nachrichten, Standort, Anrufe ueber Simple Voice Chat.",
+  "environment": "client",
+  "mixins": ["taschenhandy.mixins.json"],
+  "entrypoints": { "client": ["de.taschenhandy.TaschenhandyClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "voicechat": "*" }
+}
